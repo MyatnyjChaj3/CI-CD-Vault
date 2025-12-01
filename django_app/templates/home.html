@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Django + K8s + Vault Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 100px; }
+        .pod { font-size: 2em; color: #2c3e50; margin: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Привет из Kubernetes!</h1>
+    <p>Это приложение работает в нескольких репликах.</p>
+    <div class="pod">
+        <strong>Текущий под:</strong> {{ hostname }}
+    </div>
+    <p>Обновляй страницу — hostname должен меняться (балансировка)</p>
+</body>
+</html>x
